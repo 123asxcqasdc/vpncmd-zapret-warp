@@ -1,13 +1,13 @@
 # VpnCMD bootstrap installer
 # Usage in cmd:
-#   powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://vpn-cmd.p7z.ru/install.ps1 | iex"
+#   powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://vpn-cmd.jo3.org/install.ps1 | iex"
 #
 # Downloads VpnCMD.bat to %USERPROFILE%\Downloads\VpnCMD and runs it elevated.
 
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 
-$url = 'https://vpn-cmd.p7z.ru/VpnCMD.bat'
+$url = 'https://vpn-cmd.jo3.org/VpnCMD.bat'
 
 $base = Join-Path ([Environment]::GetFolderPath('UserProfile')) 'Downloads'
 if (-not (Test-Path -LiteralPath $base)) {
