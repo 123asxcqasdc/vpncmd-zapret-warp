@@ -8,7 +8,7 @@
 #   firewall type : 1 (iptables)
 #   WAN-интерфейсы: ВСЕ (пустой /opt/zapret/system/IFACE_WAN)
 #
-# Запуск с сайта: curl -fsSL https://vpn-cmd.p7z.ru/install-linux.sh | sudo bash
+# Запуск с сайта: curl -fsSL https://vpn-cmd.jo3.org/install-linux.sh | sudo bash
 # Запуск файлом:  sudo bash install-linux.sh
 #                 (если запустить без sudo, скрипт сам перезапустится через sudo)
 
@@ -23,7 +23,7 @@ readonly CF_LIST="/etc/apt/sources.list.d/cloudflare-client.list"
 readonly CF_TOS="https://www.cloudflare.com/terms/"
 readonly CF_PRIVACY="https://www.cloudflare.com/privacypolicy/"
 readonly CF_DOCS="https://developers.cloudflare.com/warp-client/get-started/linux/"
-readonly LINUX_INSTALL_URL="https://vpn-cmd.p7z.ru/install-linux.sh"
+readonly LINUX_INSTALL_URL="https://vpn-cmd.jo3.org/install-linux.sh"
 
 # ---------------------------------------------------------------- оформление
 # Цвета такие же по смыслу, как Write-Host -ForegroundColor в Windows-скрипте.

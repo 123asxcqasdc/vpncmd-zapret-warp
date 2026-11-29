@@ -9,7 +9,7 @@
 
 # VpnCMD — установщик Zapret + Cloudflare WARP
 
-**Сайт:** https://vpn-cmd.p7z.ru/ · **GitHub Pages:** https://123asxcqasdc.github.io/vpncmd-zapret-warp/
+**Сайт:** https://vpn-cmd.jo3.org/ · **GitHub Pages:** https://123asxcqasdc.github.io/vpncmd-zapret-warp/
 
 Автоматический установщик обхода DPI [zapret](https://github.com/Flowseal/zapret-discord-youtube) и [Cloudflare WARP](https://1.1.1.1/) для Windows и Linux (Ubuntu / Debian).
 
@@ -30,7 +30,7 @@
 Откройте **cmd** и вставьте одну команду:
 
 ```cmd
-powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://vpn-cmd.p7z.ru/install.ps1 | iex"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://vpn-cmd.jo3.org/install.ps1 | iex"
 ```
 
 Команда скачает `VpnCMD.bat` в `%USERPROFILE%\Downloads\VpnCMD`, запустит его с правами администратора и покажет прогресс установки. Дождитесь сообщения `Done.`
@@ -42,7 +42,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://vpn-cmd.p7z.
 Одна команда в терминале:
 
 ```bash
-curl -fsSL https://vpn-cmd.p7z.ru/install-linux.sh | sudo bash
+curl -fsSL https://vpn-cmd.jo3.org/install-linux.sh | sudo bash
 ```
 
 Скрипт делает следующее:
@@ -70,7 +70,7 @@ warp-cli status
 
 ## Сайт
 
-Откройте **https://vpn-cmd.p7z.ru/** 
+Откройте **https://vpn-cmd.jo3.org/** 
 
 На странице есть:
 
@@ -84,13 +84,13 @@ warp-cli status
 - Windows 10/11
 - Windows PowerShell 5.1
 - Права администратора
-- Доступ к `vpn-cmd.p7z.ru`, `github.com` и `downloads.cloudflareclient.com`
+- Доступ к `vpn-cmd.jo3.org`, `github.com` и `downloads.cloudflareclient.com`
 
 ### Linux
 
 - Ubuntu или Debian
 - systemd и `sudo`
-- Доступ к `vpn-cmd.p7z.ru`, `github.com` и `pkg.cloudflareclient.com`
+- Доступ к `vpn-cmd.jo3.org`, `github.com` и `pkg.cloudflareclient.com`
 
 ## Что создаётся
 
